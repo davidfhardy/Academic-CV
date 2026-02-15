@@ -1,0 +1,306 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Important note:
+% This template requires the resume.cls file to be in the same directory as the
+% .tex file. The resume.cls file provides the resume style used for structuring the
+% document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass{resume} % Use the custom resume.cls style
+
+\usepackage[left=0.5in,top=0.5in,right=0.5in,bottom=0.5in]{geometry} % Document margins
+%\usepackage{fontspec}
+\usepackage{lmodern}
+\usepackage[default]{lato}
+%\usepackage{times}
+\usepackage{fontawesome}
+\usepackage{enumitem}
+\usepackage[
+	colorlinks=false,
+	pdfborder={0 0 0},
+	pdfusetitle
+]{hyperref}
+\urlstyle{same}
+
+\name{David Hardy} % Your name
+%\address{+1 647 890 0535, davidhardy@cmail.carleton.ca} % Your phone number and email
+\address{\faEnvelope\space davidhardy@cmail.carleton.ca \space \faLinkedin \space \url{www.linkedin.com/in/dfhardy/} \space \faGithub \space \url{www.github.com/davidfhardy}}%\faGlobe\space www.davidhardy.ca} % Your address
+
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\newcommand{\sectionspace}{\vspace*{0.5cm}}
+
+% \setmainfont{Lato}[
+%     Path=./Fonts/Lato/,
+%     Scale = 1,
+%     Extension = .ttf,
+%     UprightFont=*-Regular,
+%     BoldFont=*-Bold,
+%     ItalicFont=*-Italic,
+%     BoldItalicFont=*-BoldItalic
+% ]
+
+\begin{document}
+
+\raggedright
+
+\vspace{1cm}
+
+%\hrule height 1pt
+
+\input{Sections/Education}
+\sectionspace
+\input{Sections/Work History}
+\sectionspace
+\input{Sections/Awards}
+\sectionspace
+\input{Sections/Affiliations}
+\sectionspace
+\input{Sections/Activities}
+\sectionspace
+\input{Sections/Publications}
+\sectionspace
+\input{Sections/Conference Papers}
+\sectionspace
+\input{Sections/Patents}
+
+%\vspace{0.25cm}
+%
+%% EDUCATION -----------------------------------------
+%
+%\begin{rSection}{Education}
+%
+%{\textbf{M.A.Sc, Electrical and Computer Engineering}} \hfill {\small Sep 2023--Aug 2025 (expected) } 
+%\\ Carleton University \hfill {\small Ottawa, ON}
+%\\ {Cumulative GPA: 12.0 / 12.0 (A+)}
+%
+%{\textbf{B.A.Sc, Electrical and Computer Engineering}} \hfill {\small Sep 2018--Jun 2023} 
+%\\ University of Waterloo \hfill{\small Waterloo, ON}
+%\\ {Cumulative GPA: 3.7 / 4.0 (A-)}
+%
+%\end{rSection}
+%
+%% RESEARCH EXPERIENCE -----------------------------
+%
+%\begin{rSection}{Research Experience}
+%{\bf Graduate Student Researcher} \hfill {\small Sep 2023--Present} \\
+%Carleton University, Metamaterials and Antenna Research Squad \hfill {\small Ottawa, ON}
+%\begin{itemize}[topsep=-6pt, itemsep=-5pt]
+%    \item Research Focus: leaky-wave antennas, reflectarray metasurfaces, optically-transparent materials
+%    \item Projects:
+%        \begin{itemize}[topsep=-6pt, itemsep=-5pt]
+%            \item Optically transparent reflectarray antenna for mm-wave applications
+%            \item Reconfigurable leaky-wave antenna with open-stopband suppression in the X-band
+%            \item Leaky-wave antennas for angle-of-arrival detection in the X-band
+%        \end{itemize}
+%    \item Trained in operating the following equipment in the microfabrication facility at Carleton University (CUMFF): E-beam evaporator, photolithorgraphy spin coater, and mask aligner
+%\end{itemize}
+%
+%\vspace{0.15cm}
+%
+%{\bf Undergraduate Research Assistant} \hfill {\small
+%Jan 2023--Apr 2023} \\
+%University of Waterloo, ACR Laboratory \hfill {\small Waterloo, ON} 
+%\begin{itemize}[topsep=-6pt, itemsep=-5pt]
+%    \item Assisted PhD student with 3D printing of dielectric resonator antennas
+%\end{itemize}
+%\end{rSection}
+%
+%\vspace{0.15cm}
+%
+%% TEACHING EXPERIENCE -------------------------------
+%
+%\begin{rSection}{Teaching Experience}
+%
+%{\bf Teaching Assistant} \hfill {\small Sep 2023--Present} \\
+%Carleton University \hfill {\small Ottawa, ON} 
+%\begin{itemize}[topsep=-6pt, itemsep=-7pt]
+%    \item Held lab sessions for ECOR 1043 - Circuit Fundamentals
+%    \item Assisted students in creating breadboard circuits and raspberry pi programming 
+%    \item Taught students how to use lab equipment for electronic circuits (oscilloscopes, function generators, digital multimeters)
+%\end{itemize}
+%
+%\vspace{0.15cm}
+%
+%{\bf Teaching Assistant} \hfill {\small Jan 2022--Apr 2022} \\
+%Humber College \hfill {\small Toronto, ON} 
+%\begin{itemize}[topsep=-6pt, itemsep=-6pt]
+%    \item Held tutorial sessions for STAT 5002 - Quantitative Methods
+%\end{itemize}
+%
+%\end{rSection}
+%
+%\vspace{0.15cm}
+%
+%% PROFESSIONAL INTERNSHIP EXPERIENCE ----------------
+%
+%\begin{rSection}{Professional Internship Experience}
+%
+%{\bf Hardware Engineer } \hfill {\small Sep 2022--Dec 2022} \\
+%Untether AI \hfill {\small Toronto, ON} 
+%\begin{itemize}[topsep=-6pt, itemsep=-6pt]
+%    \item Performed timing analysis for RAM circuits using Cadence
+%    \item Wrote Python scripts to measure power consumption of circuits in the hardware accelerator
+%\end{itemize}
+%
+%\vspace{0.15cm}
+%
+%{\bf Electrical Engineering Assistant } \hfill {\small Jan 2021--Apr 2021} \\
+%IBI Group \hfill {\small Toronto, ON} 
+%\begin{itemize}[topsep=-6pt, itemsep=-6pt]
+%    \item Reported to the lead electrical engineer and drafted electrical drawings for building systems: power, grounding, communications, and lighting
+%    \item Coordinated electrical system routing with mechanical and structural engineers
+%\end{itemize}
+%
+%{\bf Electrical Designer} \hfill {\small Sep 2019--Dec 2019} \\
+%Plan Group \hfill {\small Toronto, ON} 
+%\begin{itemize}[topsep=-6pt, itemsep=-6pt]
+%    \item Routed conduit for power and communication systems and followed guidelines outlined by the Ontario Electrical Safety code (ESA) 
+%\end{itemize}
+%
+%\end{rSection}
+%
+%% PUBLICATIONS -------------------------------------
+%
+%\begin{rSection}{Publications}
+%
+%{\large\bfseries Conferences} \\[0.25cm]
+%D.~F.~Hardy and S.~Gupta, ``Reconfigurable Microstrip Leaky-Wave Antenna with Real-Time Open-Stopband Suppression'', \emph{2024 IEEE International Symposium on Antennas and Propagation and ITNC-USNC-URSI Radio Science Meeting}, Florence, Italy, 2024 
+%
+%\vspace{0.15cm}
+%
+%{\large\bfseries Submitted} \\[0.25cm]
+%
+%Francis Baccin-Smith, D.~F.~Hardy, and S.~Gupta, ``Flexible Antipodal Vivaldi Leaky-Wave Antennas'', \emph{2025 19\textsuperscript{th} European Conference on Antennas and Propagation (EuCAP)}, Stockholm, Sweden, 2025
+%
+%D.~F.~Hardy, Keigan Macdonell, and S.~Gupta, ``Practical Considerations of a Multi-Port Leaky-Wave Antenna Array for Direction Finding'', \emph{2025 19\textsuperscript{th} European Conference on Antennas and Propagation (EuCAP)}, Stockholm, Sweden, 2025
+%
+%% D.~Hardy and S.~Gupta, ``Optically Transparent Reflectarray Using Fine-Metal-Lines and a Honeycomb-Meshed Ground Plane'', \emph{Some IEEE Magazine}, 2024.
+%    
+%\end{rSection}
+%
+%% PRESENTATIONS -------------------------------------
+%
+%\begin{rSection}{Presentations}
+%
+%``\emph{Reconfigurable Microstrip Leaky-Wave Antenna with Real-Time Open-Stopband Suppression}'', D.~Hardy, S.~Gupta (Presented by K.~MacDonell), \emph{2024 IEEE International Symposium on Antennas and Propagation and
+%ITNC-USNC-URSI Radio Science Meeting}, Florence, Italy, July, 2024
+%    
+%\end{rSection}
+%
+%% PATENTS -------------------------------------
+%
+%% \begin{rSection}{Presentations}
+%
+%% ``\emph{Reconfigurable Microstrip Leaky-Wave Antenna with Real-Time Open-Stopband Suppression}'', D.~Hardy, S.~Gupta (Presented by K.~MacDonell), \emph{2024 IEEE International Symposium on Antennas and Propagation and
+%% ITNC-USNC-URSI Radio Science Meeting}, Florence, Italy, July, 2024
+%    
+%% \end{rSection}
+%
+%% AWARDS -------------------------------------------
+%
+%\begin{rSection}{Awards} 
+%
+%{\bf Research Assistantship Award}{, Carleton University} \hfill{\small Sep 2023--Aug2025} \\
+%Award valued at \$36k over this duration.
+%
+%\vspace{0.15cm}
+%
+%{\bf Teaching Assistantship Award}{, Carleton University} \hfill{\small Sep 2023--Aug2025} \\
+%Award valued at \$24k over this duration.
+%
+%\vspace{0.15cm}
+%
+%{\bf Mitacs Accelerate Internship}{, Carleton University} \hfill{\small Dec 2024--Apr 2025} \\
+%Award valued at \$20k over this duration.
+%
+%\vspace{0.15cm}
+%
+%{\bf Norman Esch Entrepreneurship Award}{, University of Waterloo} \hfill{\small April 2023} \\ 
+%Awarded to engineering final-year project groups demonstrating creativity and entrepreneurship in the pursuit of research and development and its potential commercialization. Award valued at \$10,000. 
+%
+%\end{rSection}
+%
+%\vspace{0.15cm}
+%
+%% PROFESSIONAL AFFILIATIONS ------------------------
+%
+%\begin{rSection}{Professional Affiliations}
+%
+%\textbf{Metamaterials and Antenna Research Squad}, Carleton University \hfill {\small Sep 2023--Present} \\[0.15cm]
+%%
+%\textbf{IEEE Young Professionals (IEEE YP)} \hfill {\small Aug 2024--Present} \\ 
+%\begin{itemize}[topsep=-6pt, itemsep=-7pt]
+%    \item Responsible for maintaining the website for the IEEE YP Ottawa section
+%\end{itemize} 
+%
+%\vspace{0.15cm}
+%
+%\textbf{Institute of Electrical and Electronics Engineers (IEEE)}, Student Member \hfill {\small Sep 2024--Present} 
+%\end{rSection}
+%
+%\vspace{0.15cm}
+%
+%% PROJECTS ------------------------------------------
+%
+%\begin{rSection}{Projects}
+%
+%{\bf Wireless RF Power Meter}, Final-Year Project, University of Waterloo \hfill {\small Sep 2022--April 2023} 
+%\begin{itemize}[topsep=-6pt, itemsep=-7pt]
+%    \item Designed and fabricated a handheld spectrum analyzer for Wi-Fi/Bluetooth signals (2.375--2.525 GHz) in a team of six for the undergraduate final year project. 
+%    \item Designed the power detector circuit and digital signal processing unit. Characterized fabricated devices with VNA measurements (S-parameters, noise figure, phase noise, etc.)
+%    \item Project was awarded with the Norman Esch Entrepreneurship Award by the University of Waterloo for demonstrating excellence and entrepeneurship 
+%\end{itemize}
+%
+%\end{rSection}
+%%--------------------------------------------------------------------------------
+%%    ACTIVITIES
+%%-----------------------------------------------------------------------------------------------
+%\begin{rSection}{Activities}
+%
+%{\bf Telecommunications Team Member},{ UW Orbital, University of Waterloo}  \hfill {\small Sep 2022--Jan 2023}
+%\begin{itemize}[topsep=-6pt, itemsep=-7pt]
+%    \item UW Orbital is a student design team at the University of Waterloo focused on building CubeSats
+%    \item Developed an application for sending and receiving commands for the CubeSat. Application consisted of a frontend built with JavaScript and a backend built with Python (Flask)
+%\end{itemize}
+%
+%% \vspace{0.15cm}
+%
+%% {\bf Hardware Club},{ UW Orbital, University of Waterloo}  \hfill {\small Jan 2020--Apr 2020}
+%% \begin{itemize}[topsep=-6pt, itemsep=-7pt]
+%%     \item Upper-year students taught general knowledge about hardware
+%%     \item Learned to use LTspice 
+%% \end{itemize}
+%
+%\vspace{0.15cm}
+%
+%{\bf Engineering Mentor}, {University of Waterloo} \hfill {\small Sep 2022--Nov 2022} 
+%\begin{itemize}[topsep=-6pt, itemsep=-7pt]
+%    \item Mentored first-year engineering students and performed resume critiques
+%\end{itemize}
+%
+%\vspace{0.15cm}
+%
+%{\bf Parks Canada Outdoors Club of Carleton}{, Carleton} \hfill {\small Sep 2024--Present} \\ 
+%
+%\end{rSection}
+%----------------------------------------------------------------------------------------
+%	SKILLS SECTION
+%----------------------------------------------------------------------------------------
+% \begin{rSection}{Skills}
+% {\bf Programming Languages and Frameworks }
+% \\list whatever programming skills you have\\\\
+% {\bf Languages}
+% \\languages
+% \end{rSection}
+
+
+
+
+
+\end{document}----------------------------
+
